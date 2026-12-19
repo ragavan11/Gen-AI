@@ -1,0 +1,9 @@
+Order,Channel,Units,Revenue,Cost
+A01,Organic,12,480,145
+A02,Search,6,300,100
+A03,Social,9,360,130
+A04,Organic,15,750,270
+A05,Social,8,320,
+A06,Search,2,100,40
+A06,Search,2,100,40
+A07,Return,-1,-50,0

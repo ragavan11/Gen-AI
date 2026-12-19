@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fieldnote | CSV analyst</title><link rel="stylesheet" href="style.css">
+<header><strong><span>◩</span> Fieldnote</strong> <small>CSV ANALYST</small></header>
+<main><section><div class="row"><h1>Check your data</h1><button id="sample">Try sample</button></div>
+<p>Load a UTF-8 CSV or paste rows with a header. Up to 1 MB and 20,000 rows.</p>
+<label for="file" class="picker">Choose a CSV file<input type="file" id="file" accept=".csv,text/csv"></label>
+<textarea id="data" placeholder="Product,Units,Sales" aria-label="CSV text" spellcheck="false"></textarea>
+<label><input id="online" type="checkbox" disabled> Add model commentary</label>
+<p id="notice">Local calculations only. See README to configure an optional model.</p>
+<button id="run">Analyse data →</button><p id="error" role="alert"></p></section>
+<section class="report">
+<div class="row"><h2>Data profile</h2><button id="save" disabled>Export JSON ↓</button></div>
+<div id="result" aria-live="polite"><p>Load a file and select Analyse data to see your report.</p></div>
+</section></main><script src="app.js"></script></html>
