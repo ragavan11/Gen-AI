@@ -1,0 +1,62 @@
+{
+  "report": {
+    "rows": 8,
+    "columns": 5,
+    "duplicates": 1,
+    "blanks": 1,
+    "fields": [
+      {
+        "name": "Order",
+        "missing": 0,
+        "distinct": 7,
+        "kind": "text",
+        "most_frequent_count": 2
+      },
+      {
+        "name": "Channel",
+        "missing": 0,
+        "distinct": 4,
+        "kind": "text",
+        "most_frequent_count": 3
+      },
+      {
+        "name": "Units",
+        "missing": 0,
+        "distinct": 7,
+        "kind": "number",
+        "total": 53.0,
+        "mean": 6.625,
+        "median": 7.0,
+        "minimum": -1.0,
+        "maximum": 15.0
+      },
+      {
+        "name": "Revenue",
+        "missing": 0,
+        "distinct": 7,
+        "kind": "number",
+        "total": 2360.0,
+        "mean": 295.0,
+        "median": 310.0,
+        "minimum": -50.0,
+        "maximum": 750.0
+      },
+      {
+        "name": "Cost",
+        "missing": 1,
+        "distinct": 6,
+        "kind": "number",
+        "total": 725.0,
+        "mean": 103.57142857142857,
+        "median": 100.0,
+        "minimum": 0.0,
+        "maximum": 270.0
+      }
+    ]
+  },
+  "actions": [
+    "Review 1 repeated rows before calculating totals. Check the transaction ID to distinguish repeat sales from duplicate uploads.",
+    "Start with Cost. 1 of 8 values are blank. Confirm how the source records missing values.",
+    "Check negative values in Units against the source."
+  ]
+}

@@ -30,3 +30,11 @@ python app.py
 Use the full endpoint and model ID from your server. For a hosted endpoint, use HTTPS and set AI_API_KEY in your environment if authentication is required. Never put a key in source control. Requests use a messages array with role and content, and read choices[0].message.content.
 
 Select the model option in the interface only when you want to send data to this server. Review generated text for mistakes. The Python server listens on loopback for individual use. Do not expose it to the public internet.
+
+[Read the sample findings](SAMPLE_REPORT.md) or inspect the [actual exported report](sample-report.json).
+
+## Desktop and mobile previews
+
+The Project checks workflow captures desktop and mobile screenshots using demo inputs. Open a successful run in GitHub Actions and download the **screenshots** artifact, retained for 14 days. To reproduce locally, start the app using the command in the workflow, install Playwright for Python and run **python capture.py** with Google Chrome available.
+
+[Architecture](ARCHITECTURE.md) · [Demo](DEMO.md) · [Checks](TEST_RESULTS.md) · [Changes](CHANGELOG.md)
