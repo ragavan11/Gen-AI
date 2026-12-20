@@ -2,6 +2,8 @@
 
 A Python CSV profiler for analysts. Inspect missing fields, repeated records and numeric distributions before building a report. Add an optional generative model to explain the aggregate results.
 
+[Desktop preview](preview-desktop.png) · [Mobile preview](preview-mobile.png)
+
 ## Run locally
 
 Run **python app.py** with Python 3.10 or newer. Open [Fieldnote](http://127.0.0.1:8012). No packages or account required for local calculations.
@@ -17,6 +19,7 @@ Only column names and summaries enter the optional prompt. They can still reveal
 ## Verification
 
 Run **python -m unittest -v** from this folder. Tests cover parsing, malformed input, summary values and the model boundary with a mock.
+
 ## Optional model connection
 
 Local mode works without an account. To enable generated answers, configure your own chat-completions-compatible endpoint before starting Python. In PowerShell, set the following variables in the current terminal.
@@ -34,6 +37,10 @@ Select the model option in the interface only when you want to send data to this
 [Read the sample findings](SAMPLE_REPORT.md) or inspect the [actual exported report](sample-report.json).
 
 ## Desktop and mobile previews
+
+![Fieldnote sample CSV and data quality findings](preview-desktop.png)
+
+[Open the mobile view](preview-mobile.png)
 
 The Project checks workflow captures desktop and mobile screenshots using demo inputs. Open a successful run in GitHub Actions and download the **screenshots** artifact, retained for 14 days. To reproduce locally, start the app using the command in the workflow, install Playwright for Python and run **python capture.py** with Google Chrome available.
 
